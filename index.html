@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>La Sociedad te espera...</title>
+  <style>
+    body {
+      background-color: black;
+      color: red;
+      font-family: 'Creepster', cursive;
+      text-align: center;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 3em;
+      white-space: nowrap;
+      border-right: 2px solid red;
+      width: 0;
+      overflow: hidden;
+      animation: typing 6s steps(30, end) forwards;
+    }
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+    button {
+      margin-top: 50px;
+      padding: 20px;
+      font-size: 1.5em;
+      background: darkred;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: crimson;
+    }
+    #final {
+      display: none;
+      font-size: 2em;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <h1>La Sociedad te espera...</h1>
+  <button onclick="openTicket()">¿Estás lista?</button>
+  <div id="final">¡Nos vemos en la oscuridad…!</div>
+
+  <script>
+    function openTicket() {
+      // Reemplaza este enlace con la URL pública de tu boleto
+      window.open("https://drive.google.com/file/d/1Is4EsgzP7ttzBlKSJbQvKDyZPN1ucCYf/view?usp=drivesdk", "_blank");
+      document.getElementById("final").style.display = "block";
+    }
+  </script>
+</body>
+</html>
